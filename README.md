@@ -1,136 +1,85 @@
-# Hakim Digital Studio — website
+# Hakim Creative Studio — website
 
-A static website built with plain **HTML, CSS and JavaScript**. No frameworks, no Node.js, no build step.
-It works on GitHub Pages, including when published under a repository sub-path (all links are relative).
+A static website in plain **HTML, CSS and JavaScript**. No frameworks, no build step, no paid services.
+It works on GitHub Pages, including under a repository sub-path (all links are relative).
 
 ## Folder structure
 
 ```
-hakim-digital-studio/
-├── index.html            Homepage (hero, services, portfolio, process, pricing, about, shop teaser, FAQ, contact)
-├── shop.html             Sample digital-products catalogue
-├── product.html          Product detail page (opened as product.html?id=<product-id>)
-├── privacy.html          Privacy Policy TEMPLATE (review before publishing)
-├── terms.html            Terms and Conditions TEMPLATE (review before publishing)
-├── refund-policy.html    Refund Policy TEMPLATE (complete before any sales)
-├── robots.txt            Search-engine rules (needs your site URL after publishing)
-├── sitemap.xml           Sitemap (needs your site URL after publishing)
-├── css/
-│   └── style.css         All styling. Colours, fonts and spacing are CSS variables at the top (:root).
-├── js/
-│   ├── config.js         ★ YOUR SETTINGS: WhatsApp number, email, prices, optional form service
-│   ├── main.js           Mobile menu, WhatsApp/email links, prices, footer year, contact form
-│   ├── products.js       ★ Shop catalogue data (sample products)
-│   └── shop.js           Draws the shop and product pages from products.js
-└── images/
-    ├── hakim.jpg / .webp Your photo, resized and compressed (original was 2.1 MB; now ~100 KB / ~57 KB)
-    ├── favicon.svg       Browser-tab icon
-    └── products/         Six SAMPLE product previews (illustrative SVGs — replace with real ones)
+index.html  services.html  templates.html  digital-products.html  product.html
+portfolio.html  about.html  contact.html  licence.html
+privacy.html  terms.html  refund-policy.html  404.html
+sitemap.xml  robots.txt
+data/products.json      ★ the product catalogue (add and edit products here)
+css/style.css           colours, fonts and spacing are variables at the top (:root)
+js/config.js            ★ WhatsApp number, email, reply-time text, form service URL
+js/layout.js            shared header and footer (edit the links once here)
+js/main.js              menu, WhatsApp/email links, contact form
+js/catalogue.js         draws the shops and product pages from products.json
 ```
 
-## What changed from your old site
+There is no `images/` folder yet and no page needs one. Covers, previews and the favicon are drawn with CSS/SVG.
 
-- **Rebranded** from "Hakim Web Studio" to **Hakim Digital Studio**, with the forest/cream/sage/charcoal/white palette, a serif + sans type pairing, and flatter, less-rounded styling.
-- **Kept and improved:** your four concept projects (La Bella, Kampala Hub, FitForge, Nexora) with their links, your photo, the FAQ, the concept-projects disclaimer, the WhatsApp floating button, the 4-step process and your footer-year script.
-- **New:** services detail (7 services), pricing packages with exclusions, About section, shop + product pages, contact/quotation form, Privacy/Terms/Refund templates, `robots.txt`, `sitemap.xml`, favicon, accessibility improvements (skip link, focus styles, native `<details>` FAQ, reduced-motion support).
-- **Removed on purpose:** the old AED 199 starting price (replaced by your new AED 399 / 799 / 149 packages), the "2–3 days" delivery promise (timelines now depend on scope), "Google Maps location" and "social media links" from the inclusions (they weren't in your new package lists), decorative emoji icons, and the dead `#` link on Kampala Hub (it now says "Demo link coming soon").
-- **File layout:** `style.css` → `css/style.css`, `script.js` → `js/main.js` (+ `config.js`), `images/hakim.png` → optimised `hakim.jpg/.webp`.
+## Preview it on your computer
 
-## Open and test in Visual Studio Code
+1. VS Code: **File → Open Folder…** and choose this folder.
+2. Install the **Live Server** extension, right-click `index.html` → **Open with Live Server**.
+   (Please do not double-click the files: the shop reads `data/products.json`, which browsers block on a local file.)
+3. Press **F12** and check the Console tab has no red errors.
 
-1. Unzip the folder, then in VS Code choose **File → Open Folder…** and select `hakim-digital-studio`.
-2. Install the **Live Server** extension (by Ritwick Dey): Extensions icon → search "Live Server" → Install.
-3. Right-click `index.html` → **Open with Live Server**. The site opens at something like `http://127.0.0.1:5500/` and refreshes when you save.
-   - Alternative with no extension: open the VS Code terminal (**Terminal → New Terminal**) and run `python -m http.server 8000`, then visit `http://localhost:8000`.
-   - Please preview through a local server rather than double-clicking the file; it matches how GitHub Pages serves the site.
-4. Press **F12** in the browser and check the **Console** tab: it should show no red errors.
-5. Test on a phone-sized screen: DevTools → toggle device toolbar (Ctrl+Shift+M).
+## Daily tasks
 
-## Put your real details in (js/config.js)
+### Change contact details
+Edit `js/config.js`: `whatsappNumber` (digits only, e.g. `971558311047`), `email`, `responseTime`.
+Every button and link on the site reads from there.
 
-```js
-whatsappNumber: "971558311047",          // digits only: country code + number, no +, spaces, dashes or leading 0
-email: "hakimwebsites.ug@gmail.com",
-formEndpoint: "",                        // optional form service URL (see below)
-prices: { starter: 399, business: 799, careFrom: 149 }
+### Add a product
+1. Open `data/products.json`. Copy one whole `{ ... }` product block, paste it after the last one (keep a comma between blocks).
+2. Change `id` (lowercase, no spaces, unique), `name`, `division` (`templates` or `digital`), `category`, texts, lists.
+3. Save. It appears on the right shop page automatically; the category filter updates itself.
+
+### Make a product buyable (Payhip)
+1. Create the product on Payhip and upload the files there. Payhip handles checkout, payment and delivery.
+2. In `products.json` for that product set:
+   - `"payhipUrl": "https://payhip.com/b/XXXXX"` (paste your real link),
+   - `"price": 149` (a number) and `"currency"`,
+   - `"status": "available"`,
+   - remove `"sample": true`, and fill every list (`includes`, `pagesIncluded`, `features`, `requirements`, `installation`, `thirdParty`, `licenceSummary`) so customers know exactly what they get.
+3. **Safety rule:** a Buy button shows only if status is `available` AND price is a number AND the link is a real `https://payhip.com/...` URL. While the URL is `PAYHIP_URL_GOES_HERE`, nothing can be bought, and the browser console warns you.
+4. Test the link by clicking Buy on the live page (and do a test purchase in Payhip's own test options before announcing).
+5. Optional: Payhip also offers embedded Buy buttons. Check Payhip's current help pages before adding one, and update the Privacy Policy if you do. The plain link used here works without any extra script.
+
+### Hide or remove a product
+Set `"status": "hidden"`. It disappears everywhere. `"coming-soon"` shows it but disables buying.
+
+### The six current products are SAMPLES
+They are the placeholder products from your earlier site, shown as "Coming soon / Sample listing" with no prices. Replace them with real products or set them to `hidden`.
+
+### Add images (optional, later)
+Create these folders and add files, then point to them in `products.json` / the pages:
 ```
+images/products/<product-id>-cover.jpg      1200×900, JPG or WebP, under 200 KB
+images/products/<product-id>-desktop.jpg    real screenshots; list them in "previews"
+images/portfolio/<project>.jpg              1600×1000 screenshot of each demo (see comment in portfolio.html)
+images/about/hakim.jpg                      optional photo (see comment in about.html)
+```
+Use only paths of files that exist. If a product cover image fails to load, a designed CSS cover is shown instead. Write meaningful `alt` text.
 
-- **WhatsApp format:** international number, digits only. UAE mobile `055 831 1047` becomes `971558311047` (drop the leading 0, add 971). The site builds `https://wa.me/971558311047?text=…` links and URL-encodes the message for you. **Every** WhatsApp button reads this one value.
-- **Prefilled message:** change `defaultWhatsAppMessage` in `config.js`. Service and package buttons have their own messages (the `data-wa-message` attribute in `index.html`).
-- **Prices:** change the numbers in `config.js`; the pricing cards and the hero note update. (The currency label "AED" is plain text in `index.html`.)
-- These contact details were **copied from your old website** — please confirm they are still right.
+### Connect the contact form (Formspree or Web3Forms)
+Right now the form opens WhatsApp or your email app, so no enquiry is ever lost.
+To receive submissions automatically: create a free account at Formspree or Web3Forms, create a form, copy its endpoint URL into `formEndpoint` in `js/config.js`, send yourself a test, then edit `privacy.html` to name that service. Check the provider's current free-plan limits and instructions yourself first. Check Web3Forms' format, since it may need its access key in the request; Formspree accepts the JSON the form already sends.
+
+## Before you go live — checklist
+
+- [ ] Run `git checkout -b redesign-creative-studio` and add these files on that branch (not your live branch).
+- [ ] Complete every `[square bracket]` in `privacy.html`, `terms.html`, `refund-policy.html`, `licence.html`; get professional advice for UAE requirements; then delete the yellow "Template" banner.
+- [ ] Do not sell anything until refund policy and licence terms are finished.
+- [ ] Confirm "Technologies" for La Bella and Nexora (see TODO comments in `portfolio.html`).
+- [ ] Replace `YOUR-SITE-URL` in `sitemap.xml` and `robots.txt` after publishing; add `<link rel="canonical">` and an Open Graph image to each page when you have a final address and image.
+- [ ] Check the live site on your own phone.
 
 ## Publish with GitHub Pages
-
-1. Open the VS Code terminal in the project folder.
-2. If this folder is already your existing site's repository, copy these new files over the old ones (replace `index.html`, `style.css`, `script.js`; the old `style.css`/`script.js` in the root are no longer used and can be deleted). Then:
-   ```
-   git add .
-   git commit -m "Redesign: Hakim Digital Studio"
-   git push
-   ```
-3. If this is a **new** repository: create an empty repo on github.com (no README), then
-   ```
-   git init
-   git add .
-   git commit -m "Hakim Digital Studio website"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
-   git push -u origin main
-   ```
-4. On GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main`, folder `/ (root)` → Save.**
-5. After a minute the site is live at `https://YOUR-USERNAME.github.io/YOUR-REPO/` (or `https://YOUR-USERNAME.github.io/` if the repo is named `YOUR-USERNAME.github.io`).
-6. Open `sitemap.xml` and `robots.txt`, replace `YOUR-SITE-URL` with that address, commit and push again.
-7. GitHub Pages file names are **case-sensitive** — keep the lowercase names used here.
-
-## Checklist: things only you can fill in
-
-- [ ] Confirm WhatsApp number and email in `js/config.js`.
-- [ ] Confirm the prices you actually want to charge (AED 399 / 799 / 149 are the provisional prices you gave me — they are not market-verified).
-- [ ] Confirm statements that came from your old site: "Dubai-based", "Open for freelance projects", "Usually within 24 hours".
-- [ ] Review the FAQ answers about **payment terms** (deposit + balance) and **timelines** — I wrote them in a general way; make them match how you really work.
-- [ ] Confirm the three feature bullets under each portfolio project — I wrote them from your own project descriptions.
-- [ ] Add a demo link for **Kampala Hub** if one exists (edit the project in `index.html`).
-- [ ] Optional: replace the CSS project previews with real screenshots (save in `images/portfolio/`, then use `<img>` in the `.project-preview` block).
-- [ ] Complete `privacy.html`, `terms.html`, `refund-policy.html` (everything in `[square brackets]`) and check them against your real business and UAE requirements — consider professional advice. Remove the yellow "Template" banner only when you are done.
-- [ ] Replace sample products in `js/products.js` and sample previews in `images/products/` with real, original work. Do not sell anything until the refund policy and licence terms are finished.
-- [ ] Replace `YOUR-SITE-URL` in `sitemap.xml` and `robots.txt` after publishing.
-- [ ] Optional: add an Open Graph image and canonical URL (comment in each page's `<head>`).
-- [ ] Optional: connect a form service (below), buy a domain.
-- [ ] Decide whether to mention your values (for example halal-conscious business practices) on the About section; I did not add anything you hadn't approved.
-
-## What works now vs. what needs more setup
-
-| Feature | Status |
-|---|---|
-| Responsive layout, mobile menu, FAQ, footer year | Works now |
-| WhatsApp buttons (all read `js/config.js`), email links | Works now (links open WhatsApp / your mail app) |
-| Contact form → **WhatsApp** | Works now. Submitting opens WhatsApp with the details filled in; nothing is sent until the visitor presses send. |
-| Contact form → **Email** button | Works now (opens the visitor's email app with the enquiry filled in) |
-| Contact form → **delivered to you automatically** | **Needs a third-party form service** (e.g. Formspree, Web3Forms). Create an account, paste its URL into `formEndpoint` in `config.js`. A static site cannot receive form submissions by itself. Add that service to your Privacy Policy. |
-| Shop catalogue and product pages | Works now (sample data) |
-| **Buying and paying** | **Not implemented, on purpose.** Product pages only offer a WhatsApp enquiry. |
-| Secure delivery of paid downloads | Needs a payment/delivery service (see below) |
-| Sitemap / robots | Need your final site URL |
-
-### Taking payments safely later
-
-Don't build checkout yourself in front-end JavaScript. A static site cannot verify payments, and anything in browser code is public. When you're ready:
-
-1. Use a hosted checkout from a payment/digital-goods platform available in the UAE (check which ones support your account and your payout bank).
-2. Let that platform's **server** confirm the payment and send the buyer a private, expiring download link. Never put files in the public repo, and never put secret keys in `config.js`.
-3. Test completely in the provider's **sandbox / test mode** first.
-4. Only then link the platform's checkout from `product.html`, and finish the refund policy and licence terms.
-
-## What I tested (and what I didn't)
-
-Tested with a headless Chromium browser, serving the site from a **sub-folder URL** to mimic a GitHub Pages project site:
-
-- No console/JavaScript errors and no 404s on all 6 pages (Google Fonts excluded — the sandbox has no internet).
-- No horizontal overflow at 320, 360, 768 and 1280 px.
-- All internal links and `#anchors` resolve; all image/CSS/JS paths exist; unique titles and meta descriptions; one `<h1>` per page; every image has alt text.
-- All 17 WhatsApp links on the homepage use the configured number with an encoded message; special characters (`&`, `%`, `?`, accents) survive in the form message.
-- Mobile menu opens/closes (button, Escape, link click); FAQ opens; form validation blocks empty required fields; shop renders 6 products; product page and "not found" case.
-- Text/background colour pairings used all meet WCAG AA contrast (≥ 4.5:1).
-
-**Not tested:** a real WhatsApp send, a real form-service submission, real devices (iPhone/Android), Safari/Firefox, screen readers, and live GitHub Pages deployment. The Google Fonts (Newsreader, Inter) could not load in my sandbox, so I judged the layout with fallback fonts; they should look slightly more refined online. Please check the live site on your own phone after publishing.
+1. Commit on your branch: `git add .` then `git commit -m "Hakim Creative Studio redesign"`, then `git push -u origin redesign-creative-studio`.
+2. Review the branch (GitHub Settings → Pages can temporarily serve it, or merge into `main` when you are happy).
+3. GitHub Pages file names are **case-sensitive**: keep the lowercase names used here.
+4. `404.html` is served automatically for missing pages (its styling may not load for very deep mistyped addresses; that is normal).
