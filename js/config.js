@@ -1,32 +1,27 @@
 /* =====================================================================
-   SITE SETTINGS — the ONE file to edit for contact details and prices.
-   Every WhatsApp button, email link and price on the site reads from here.
+   SITE SETTINGS — the ONE file to edit for contact details.
+   Every WhatsApp button, email link and the contact form read from here.
    ===================================================================== */
 
 window.SITE_CONFIG = {
-  businessName: "Hakim Digital Studio",
+  businessName: "Hakim Creative Studio",
 
-  // WhatsApp number in INTERNATIONAL format, digits only.
-  // No "+", no spaces, no dashes, no leading zeros.
-  // Example (UAE mobile 055 831 1047): "971558311047"
-  // These details were carried over from your previous website — please confirm they are correct.
+  // WhatsApp number in INTERNATIONAL format, digits only (no +, spaces, dashes or leading 0).
+  // Carried over from the previous website.
   whatsappNumber: "971558311047",
 
-  // Public contact email (used for the "Email me" links).
+  // Public contact email. Confirmed by the owner.
   email: "hakimwebsites.ug@gmail.com",
 
   // Message pre-filled when someone taps a general WhatsApp button.
   defaultWhatsAppMessage:
-    "Hello Hakim Digital Studio, I am interested in getting a website for my business. Could you tell me about your packages?",
+    "Hello Hakim Creative Studio, I would like to ask about a website for my business.",
 
-  // OPTIONAL: a form-handling service endpoint (for example a Formspree or Web3Forms URL).
-  // Leave as "" and the contact form sends the enquiry to WhatsApp instead.
-  formEndpoint: "",
+  // Shown on the contact page.
+  
+  responseTime: "We aim to respond within 1–2 business days.",
 
-  // Package prices in AED. Change the numbers here and every price on the site updates.
-  prices: {
-    starter: 399,
-    business: 799,
-    careFrom: 149
-  }
+  // OPTIONAL: form service URL (Formspree or Web3Forms). Leave "" for now:
+  // the form then hands the enquiry to WhatsApp or email, so nothing is lost.
+  formEndpoint: ""
 };
