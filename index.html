@@ -1,341 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Hakim Digital Studio | Websites for Small Businesses</title>
-  <meta name="description"
-    content="Hakim Digital Studio designs clean, responsive websites for small businesses in Dubai. Packages from AED 399, WhatsApp enquiry buttons and clear written quotations." />
-  <meta name="theme-color" content="#173F35" />
+  <title>Hakim Creative Studio | Website development and digital products</title>
+  <meta name="description" content="Hakim Creative Studio builds professional business websites and sells ready-made website templates and downloadable digital resources. Based in Dubai, UAE." />
+  <meta name="theme-color" content="#17191C" />
 
-  <!-- Open Graph (link previews). To add a preview image and canonical URL after you publish,
-       add: <meta property="og:url" content="https://YOUR-SITE-URL/"> and
-            <meta property="og:image" content="https://YOUR-SITE-URL/images/og-image.jpg"> -->
+  <!-- Open Graph. After you publish, add:
+       <link rel="canonical" href="https://YOUR-SITE-URL/">
+       <meta property="og:url" content="https://YOUR-SITE-URL/">
+       <meta property="og:image" content="https://YOUR-SITE-URL/images/og-image.jpg">  (only once that image exists) -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Hakim Digital Studio" />
-  <meta property="og:title" content="Hakim Digital Studio | Websites for Small Businesses" />
-  <meta property="og:description"
-    content="Hakim Digital Studio designs clean, responsive websites for small businesses in Dubai. Packages from AED 399, WhatsApp enquiry buttons and clear written quotations." />
+  <meta property="og:site_name" content="Hakim Creative Studio" />
+  <meta property="og:title" content="Hakim Creative Studio | Website development and digital products" />
+  <meta property="og:description" content="Professional business websites, ready-made website templates and downloadable digital resources." />
 
-  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <!-- Favicon is built in (no image file needed). Replace with images/favicon.svg when you have one. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2317191C'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' text-anchor='middle' fill='%23C1A477'%3EH%3C/text%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
-
-<body>
+<body data-page="home">
   <a class="skip-link" href="#main">Skip to main content</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Hakim Digital Studio — home">
-        <span class="brand-mark" aria-hidden="true">H</span>
-        <span class="brand-name">Hakim Digital Studio</span>
-      </a>
-
-      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav">
-        <span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span class="menu-label">Menu</span>
-      </button>
-
-      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
-        <ul class="nav-list">
-          <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="shop.html">Shop</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li class="nav-cta"><a href="#contact">Get a Website</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <div id="site-header"></div>
 
   <main id="main">
 
     <!-- ============ HERO ============ -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow">Web design &amp; development &middot; Dubai</span>
-          <h1 id="hero-title">Thoughtful Websites. <em>Digital Products That Work.</em></h1>
-          <p class="lede">I help small businesses build a professional online presence through clean, responsive
-            websites designed to build trust and make it easier for customers to get in touch.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="#contact">Get a Website</a>
-            <a class="btn btn-outline" href="#portfolio">Explore My Work</a>
+        <div>
+          <h1 id="hero-title" class="fade-in">Digital ideas. Professional execution.</h1>
+          <p class="lede fade-in">We design and build professional digital experiences, websites and resources that help businesses move forward.</p>
+          <div class="btn-row fade-in">
+            <a class="btn btn-primary" href="services.html">Explore Website Services</a>
+            <a class="btn btn-outline" href="digital-products.html">Explore Digital Products</a>
           </div>
-          <p class="hero-note">Websites from AED <span data-price="starter">399</span>. <a class="text-link"
-              href="#pricing">See packages and what's included</a>.</p>
         </div>
-
-        <div class="hero-visual">
-          <div class="hero-panel" role="img"
-            aria-label="Illustration of a business website on a laptop browser and a phone">
-            <div class="mock-browser">
-              <div class="mock-bar"><span class="mock-dots"><i></i><i></i><i></i></span><span
-                  class="mock-url">yourbusiness.ae</span></div>
-              <div class="mock-body">
-                <div class="mock-nav"><strong>Your Business</strong><span>Services &nbsp; About &nbsp; Contact</span>
-                </div>
-                <small>Welcome</small>
-                <h3>Clear, friendly and easy to contact.</h3>
-                <p>Everything your customers need to know, in one place.</p>
-                <span class="mock-btn">WhatsApp us</span>
-                <div class="mock-lines"><i></i><i></i><i></i></div>
-              </div>
-            </div>
-            <div class="mock-phone">
-              <b>Your Business</b>
-              <div class="ph-h"></div>
-              <div class="ph-l"></div>
-              <div class="ph-l s"></div>
-              <div class="ph-b"></div>
-            </div>
-          </div>
-          <p class="mock-caption">Illustrative mockup &mdash; not a client website.</p>
+        <!-- Decorative geometric lattice (pure SVG, no image file) -->
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" focusable="false">
+            <defs>
+              <pattern id="lattice" width="80" height="80" patternUnits="userSpaceOnUse" patternTransform="translate(20 10)">
+                <path d="M40 0 L80 40 L40 80 L0 40 Z" fill="none" stroke="#C1A477" stroke-width="1" opacity=".55" />
+                <path d="M40 20 L60 40 L40 60 L20 40 Z" fill="none" stroke="#C1A477" stroke-width="1" opacity=".35" />
+                <path d="M0 0 L40 40 M80 0 L40 40 M0 80 L40 40 M80 80 L40 40" stroke="#F7F5F0" stroke-width=".6" opacity=".12" />
+              </pattern>
+            </defs>
+            <rect width="400" height="500" fill="#17191C" />
+            <rect width="400" height="500" fill="url(#lattice)" />
+            <rect x="120" y="170" width="160" height="160" fill="#17191C" stroke="#C1A477" stroke-width="1.5" />
+            <path d="M200 190 L260 250 L200 310 L140 250 Z" fill="none" stroke="#C1A477" stroke-width="1.5" />
+            <circle cx="200" cy="250" r="6" fill="#C1A477" />
+          </svg>
         </div>
       </div>
     </section>
 
-    <!-- ============ TRUST STRIP ============ -->
-    <section class="strip" aria-label="How I work">
-      <div class="container strip-grid">
-        <div class="strip-item"><strong>Mobile-first</strong><span>Designed to work on phones, tablets and
-            desktops.</span></div>
-        <div class="strip-item"><strong>WhatsApp-ready</strong><span>Enquiry buttons with a prefilled message.</span>
+    <!-- ============ TWO DIVISIONS ============ -->
+    <section class="divisions" aria-label="What the studio offers">
+      <div class="division division--site">
+        <div class="division-inner">
+          <h2>Website studio</h2>
+          <p>Custom business websites, landing pages, multi-page sites and redesigns, each quoted individually after a conversation about what you need.</p>
+          <a class="btn btn-gold" href="services.html">See website services</a>
         </div>
-        <div class="strip-item"><strong>Clear scope</strong><span>A written quotation before work begins.</span></div>
-        <div class="strip-item"><strong>Honest portfolio</strong><span>Concept work is always labelled as concept
-            work.</span></div>
+      </div>
+      <div class="division division--digital">
+        <div class="division-inner">
+          <h2>Digital products</h2>
+          <p>Ready-made website templates and downloadable resources, delivered as a file after checkout. Each product page lists exactly what you receive.</p>
+          <a class="btn btn-outline" href="digital-products.html">Browse digital products</a>
+        </div>
       </div>
     </section>
 
-    <!-- ============ SERVICES ============ -->
-    <section class="section section--white" id="services" aria-labelledby="services-title">
+    <!-- ============ SERVICES OVERVIEW ============ -->
+    <section class="section" id="services" aria-labelledby="services-title">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Services</span>
-          <h2 id="services-title">Websites for small businesses, scoped clearly.</h2>
-          <p>Every project starts with a conversation and a written quotation. Here is what I build, who it suits and
-            what is included.</p>
+          <hr class="rule" />
+          <h2 id="services-title">Website services</h2>
+          <p>Every project begins with a written scope and quotation, so you know what is included before work starts.</p>
         </div>
-        <div class="service-list">
-          <article class="service reveal" id="svc-landing">
-            <div>
-              <span class="service-num">01</span>
-              <h3>One-page landing websites</h3>
-            </div>
-            <div>
-              <div class="service-cols">
-                <div>
-                  <h4>Best for</h4>
-                  <p>New businesses, freelancers and anyone promoting a single service or offer.</p>
-                </div>
-                <div>
-                  <h4>Problem it solves</h4>
-                  <p>You need one clear page to send people to, instead of explaining everything in chat messages.</p>
-                </div>
-                <div>
-                  <h4>What's included</h4>
-                  <ul>
-                    <li>A single responsive page</li>
-                    <li>Introduction, services and contact sections</li>
-                    <li>WhatsApp or contact button</li>
-                    <li>Basic search-engine-friendly structure</li>
-                  </ul>
-                </div>
-              </div>
-              <p class="service-foot"><a class="text-link" href="https://wa.me/" data-wa
-                  data-wa-message="Hello Hakim Digital Studio, I am interested in a one-page landing website. Could you send me a quotation?"
-                  target="_blank" rel="noopener">Enquire about a landing page &rarr;</a></p>
-            </div>
-          </article>
-          <article class="service reveal" id="svc-business">
-            <div>
-              <span class="service-num">02</span>
-              <h3>Small-business websites</h3>
-            </div>
-            <div>
-              <div class="service-cols">
-                <div>
-                  <h4>Best for</h4>
-                  <p>Established small businesses that need more than one page.</p>
-                </div>
-                <div>
-                  <h4>Problem it solves</h4>
-                  <p>Your services, prices and contact details are scattered across social media and customers can't
-                    find them quickly.</p>
-                </div>
-                <div>
-                  <h4>What's included</h4>
-                  <ul>
-                    <li>Up to five agreed pages</li>
-                    <li>Services and about pages as needed</li>
-                    <li>Contact form or WhatsApp enquiry</li>
-                    <li>Basic on-page SEO setup</li>
-                  </ul>
-                </div>
-              </div>
-              <p class="service-foot"><a class="text-link" href="https://wa.me/" data-wa
-                  data-wa-message="Hello Hakim Digital Studio, I am interested in a small-business website. Could you send me a quotation?"
-                  target="_blank" rel="noopener">Enquire about a business website &rarr;</a></p>
-            </div>
-          </article>
-          <article class="service reveal" id="svc-portfolio">
-            <div>
-              <span class="service-num">03</span>
-              <h3>Portfolio websites</h3>
-            </div>
-            <div>
-              <div class="service-cols">
-                <div>
-                  <h4>Best for</h4>
-                  <p>Freelancers, creatives and tradespeople who want to show their work.</p>
-                </div>
-                <div>
-                  <h4>Problem it solves</h4>
-                  <p>Your best work is hard to present clearly in a chat or on a social feed.</p>
-                </div>
-                <div>
-                  <h4>What's included</h4>
-                  <ul>
-                    <li>Project gallery or case-study layout</li>
-                    <li>About and contact sections</li>
-                    <li>Mobile-friendly design</li>
-                    <li>Easy-to-update structure</li>
-                  </ul>
-                </div>
-              </div>
-              <p class="service-foot"><a class="text-link" href="https://wa.me/" data-wa
-                  data-wa-message="Hello Hakim Digital Studio, I am interested in a portfolio website. Could you send me a quotation?"
-                  target="_blank" rel="noopener">Enquire about a portfolio site &rarr;</a></p>
-            </div>
-          </article>
-          <article class="service reveal" id="svc-restaurant">
-            <div>
-              <span class="service-num">04</span>
-              <h3>Restaurant and caf&eacute; websites</h3>
-            </div>
-            <div>
-              <div class="service-cols">
-                <div>
-                  <h4>Best for</h4>
-                  <p>Restaurants, caf&eacute;s and takeaways.</p>
-                </div>
-                <div>
-                  <h4>Problem it solves</h4>
-                  <p>Customers can't easily find your menu, opening hours or location.</p>
-                </div>
-                <div>
-                  <h4>What's included</h4>
-                  <ul>
-                    <li>Menu presented on the page</li>
-                    <li>Opening hours and location section</li>
-                    <li>WhatsApp enquiry button</li>
-                    <li>Mobile-first layout</li>
-                  </ul>
-                </div>
-              </div>
-              <p class="service-foot"><a class="text-link" href="https://wa.me/" data-wa
-                  data-wa-message="Hello Hakim Digital Studio, I am interested in a restaurant or caf&eacute; website. Could you send me a quotation?"
-                  target="_blank" rel="noopener">Enquire about a restaurant site &rarr;</a></p>
-            </div>
-          </article>
-          <article class="service reveal" id="svc-redesign">
-            <div>
-              <span class="service-num">05</span>
-              <h3>Website redesigns</h3>
-            </div>
-            <div>
-              <div class="service-cols">
-                <div>
-                  <h4>Best for</h4>
-                  <p>Owners whose current website looks dated or is hard to use on a phone.</p>
-                </div>
-                <div>
-                  <h4>Problem it solves</h4>
-                  <p>An older site that doesn't present your business as well as it should.</p>
-                </div>
-                <div>
-                  <h4>What's included</h4>
-                  <ul>
-                    <li>Review of your current website</li>
-                    <li>A refreshed, responsive design</li>
-                    <li>Your existing content and images reused where suitable</li>
-                    <li>Rebuilt as a simple static website</li>
-                  </ul>
-                </div>
-              </div>
-              <p class="service-foot"><a class="text-link" href="https://wa.me/" data-wa
-                  data-wa-message="Hello Hakim Digital Studio, I would like to discuss redesigning my existing website. Could you take a look?"
-                  target="_blank" rel="noopener">Enquire about a redesign &rarr;</a></p>
-            </div>
-          </article>
-          <article class="service reveal" id="svc-whatsapp">
-            <div>
-              <span class="service-num">06</span>
-              <h3>WhatsApp enquiry integration</h3>
-            </div>
-            <div>
-              <div class="service-cols">
-                <div>
-                  <h4>Best for</h4>
-                  <p>Businesses that already take enquiries on WhatsApp.</p>
-                </div>
-                <div>
-                  <h4>Problem it solves</h4>
-                  <p>Customers have to copy your number and type a message from scratch.</p>
-                </div>
-                <div>
-                  <h4>What's included</h4>
-                  <ul>
-                    <li>Click-to-chat buttons on your site</li>
-                    <li>Prefilled message for each service or page</li>
-                    <li>Floating button for mobile visitors</li>
-                    <li>Link-based only: no chatbots or WhatsApp Business API</li>
-                  </ul>
-                </div>
-              </div>
-              <p class="service-foot"><a class="text-link" href="https://wa.me/" data-wa
-                  data-wa-message="Hello Hakim Digital Studio, I would like to add WhatsApp enquiry buttons to my website. Could you help?"
-                  target="_blank" rel="noopener">Enquire about WhatsApp buttons &rarr;</a></p>
-            </div>
-          </article>
-          <article class="service reveal" id="svc-care">
-            <div>
-              <span class="service-num">07</span>
-              <h3>Basic website maintenance</h3>
-            </div>
-            <div>
-              <div class="service-cols">
-                <div>
-                  <h4>Best for</h4>
-                  <p>Businesses with a website I built who want small updates handled for them.</p>
-                </div>
-                <div>
-                  <h4>Problem it solves</h4>
-                  <p>Small changes and checks keep getting put off.</p>
-                </div>
-                <div>
-                  <h4>What's included</h4>
-                  <ul>
-                    <li>Minor text and image updates within agreed limits</li>
-                    <li>Basic checks that links and pages still work</li>
-                    <li>Support within the agreed scope</li>
-                  </ul>
-                </div>
-              </div>
-              <p class="service-foot"><a class="text-link" href="https://wa.me/" data-wa
-                  data-wa-message="Hello Hakim Digital Studio, I am interested in your Website Care plan. Could you tell me more?"
-                  target="_blank" rel="noopener">Enquire about Website Care &rarr;</a></p>
-            </div>
-          </article>
+        <div class="service-rows">
+          <div class="service-row">
+            <h3>Business websites</h3>
+            <p>Professional sites that present a business clearly and make it easy for customers to get in touch.</p>
+            <a class="text-link" href="contact.html?service=business">Request a Quote<span class="sr-only"> for a business website</span></a>
+          </div>
+          <div class="service-row">
+            <h3>Landing pages</h3>
+            <p>One focused page for a single service, offer or campaign.</p>
+            <a class="text-link" href="contact.html?service=landing">Request a Quote<span class="sr-only"> for a landing page</span></a>
+          </div>
+          <div class="service-row">
+            <h3>Multi-page websites</h3>
+            <p>Structured sites with separate pages for services, about, portfolio and contact.</p>
+            <a class="text-link" href="contact.html?service=multipage">Request a Quote<span class="sr-only"> for a multi-page website</span></a>
+          </div>
+          <div class="service-row">
+            <h3>Website redesign</h3>
+            <p>A fresh, responsive rebuild of an outdated site, keeping what already works.</p>
+            <a class="text-link" href="contact.html?service=redesign">Request a Quote<span class="sr-only"> for a website redesign</span></a>
+          </div>
+          <div class="service-row">
+            <h3>Website maintenance</h3>
+            <p>Minor updates and basic checks within limits agreed in your quotation.</p>
+            <a class="text-link" href="contact.html?service=maintenance">Request a Quote<span class="sr-only"> for website maintenance</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED PRODUCTS (empty states until products exist) ============ -->
+    <section class="section section--white" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-head">
+          <hr class="rule" />
+          <h2 id="featured-title">Templates and digital products</h2>
+          <p>Products appear here once they are finished and on sale. Nothing is listed as available until it can be bought.</p>
+        </div>
+        <div class="feature-split" id="featuredProducts">
+          <!-- Phase 4 replaces these two panels with live product cards from data/products.json -->
+          <div class="empty-panel">
+            <h3>Website templates</h3>
+            <p>The first templates are in preparation. Each will list its pages, features, requirements, installation steps and licence terms before you buy.</p>
+            <a class="text-link" href="templates.html">Go to the templates shop</a>
+          </div>
+          <div class="empty-panel">
+            <h3>Digital resources</h3>
+            <p>Planners, guides and design templates are in preparation. Each will state its file format and what editing software you need.</p>
+            <a class="text-link" href="digital-products.html">Go to digital products</a>
+          </div>
         </div>
       </div>
     </section>
@@ -344,599 +145,155 @@
     <section class="section" id="portfolio" aria-labelledby="portfolio-title">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Portfolio</span>
-          <h2 id="portfolio-title">Concept projects that show how I work.</h2>
-          <p>These four websites are concept projects I designed to demonstrate different industries and visual styles.
-            They are not paid client projects.</p>
+          <hr class="rule" />
+          <h2 id="portfolio-title">Selected demo projects</h2>
+          <p>These are portfolio demos and concepts built to show the studio's approach. They are not completed client projects.</p>
         </div>
+
         <div class="project-grid">
-          <article class="project reveal">
-            <div class="project-preview project-preview--cream" role="img"
-              aria-label="Illustrative preview of the La Bella restaurant concept website">
-              <div class="pv-frame">
-                <div class="pv-bar"><i></i><i></i><i></i></div>
-                <div class="pv-site pv-la-bella">
-                  <div class="pv-nav"><strong>LA BELLA</strong><span>MENU</span></div>
-                  <small>AUTHENTIC ITALIAN</small>
-                  <h3>Taste Italy.</h3>
-                  <span class="pv-btn">View Menu</span>
-                </div>
+          <article class="project">
+            <div class="mock mock--lb" role="img" aria-label="Illustrative preview of the La Bella restaurant demo website">
+              <div class="mock-frame">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-page"><div class="mock-nav"><span>La Bella</span><span>Menu</span></div><div class="mock-title">Taste Italy.</div><span class="mock-btn">View menu</span></div>
               </div>
             </div>
             <div class="project-body">
-              <div class="tag-row"><span class="tag">Restaurant website</span><span class="tag tag--concept">Concept
-                  project</span></div>
-              <h3>La Bella</h3>
-              <p>A modern restaurant website concept focused on menu presentation, atmosphere and easy customer contact.
-              </p>
-              <ul class="feature-list">
-                <li>Menu presentation</li>
-                <li>Atmosphere-led visual layout</li>
-                <li>Easy ways for customers to get in touch</li>
-              </ul>
-              <div class="project-actions">
-                <a class="text-link" href="https://hakimwebsites.github.io/la-bella-restaurant" target="_blank"
-                  rel="noopener">View concept demo<span class="sr-only"> of La Bella (opens in a new tab)</span>
-                  &rarr;</a>
-                <a class="btn btn-outline" href="https://wa.me/" data-wa
-                  data-wa-message="Hello Hakim Digital Studio, I saw the La Bella concept project and would like a similar website for my business."
-                  target="_blank" rel="noopener">Request a similar website</a>
-              </div>
+              <div class="project-meta"><span class="tag">Demo project</span><span>Restaurant website</span></div>
+              <h3>La Bella Restaurant</h3>
+              <p>A modern restaurant website concept focused on menu presentation, atmosphere and easy customer contact.</p>
+              <a class="text-link" href="https://hakimwebsites.github.io/la-bella-restaurant/" target="_blank" rel="noopener">View live demo<span class="sr-only"> of La Bella Restaurant (opens in a new tab)</span></a>
             </div>
           </article>
-          <article class="project reveal">
-            <div class="project-preview project-preview--charcoal" role="img"
-              aria-label="Illustrative preview of the Kampala Hub restaurant concept website">
-              <div class="pv-frame">
-                <div class="pv-bar"><i></i><i></i><i></i></div>
-                <div class="pv-site pv-kampala">
-                  <div class="pv-nav"><strong>KAMPALA HUB</strong><span>MENU</span></div>
-                  <small>GOOD FOOD. GOOD PEOPLE.</small>
-                  <h3>Made fresh.</h3>
-                  <span class="pv-btn">Explore</span>
-                </div>
+
+          <article class="project">
+            <div class="mock mock--ph" role="img" aria-label="Illustrative preview of the Hakim Property Hub demo website">
+              <div class="mock-frame">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-page"><div class="mock-nav"><span>Property Hub</span><span>Listings</span></div><div class="mock-title">Find your next property.</div><span class="mock-btn">View listings</span></div>
               </div>
             </div>
             <div class="project-body">
-              <div class="tag-row"><span class="tag">Restaurant website</span><span class="tag tag--concept">Concept
-                  project</span></div>
-              <h3>Kampala Hub</h3>
-              <p>A bold restaurant concept designed to make important information easy to find on mobile.</p>
-              <ul class="feature-list">
-                <li>Key information easy to find on a phone</li>
-                <li>Bold, confident visual style</li>
-                <li>Clear call to action</li>
-              </ul>
-              <div class="project-actions">
-                <span class="link-pending">Demo link coming soon</span>
-                <a class="btn btn-outline" href="https://wa.me/" data-wa
-                  data-wa-message="Hello Hakim Digital Studio, I saw the Kampala Hub concept project and would like a similar website for my business."
-                  target="_blank" rel="noopener">Request a similar website</a>
-              </div>
+              <div class="project-meta"><span class="tag">Demo project</span><span>Property website</span></div>
+              <h3>Hakim Property Hub</h3>
+              <p>A property website demo designed to help visitors explore property listings and enquire about available properties.</p>
+              <a class="text-link" href="https://hakimwebsites.github.io/hakim-property-hub/" target="_blank" rel="noopener">View live demo<span class="sr-only"> of Hakim Property Hub (opens in a new tab)</span></a>
             </div>
           </article>
-          <article class="project reveal">
-            <div class="project-preview project-preview--forest" role="img"
-              aria-label="Illustrative preview of the FitForge fitness concept website">
-              <div class="pv-frame">
-                <div class="pv-bar"><i></i><i></i><i></i></div>
-                <div class="pv-site pv-fitforge">
-                  <div class="pv-nav"><strong>FITFORGE</strong><span>JOIN</span></div>
-                  <small>TRAIN SMART</small>
-                  <h3>Build your strongest self.</h3>
-                  <span class="pv-btn">Get Started</span>
-                </div>
+
+          <article class="project">
+            <div class="mock mock--ch" role="img" aria-label="Illustrative preview of the Hakim Cleaning Hub demo website">
+              <div class="mock-frame">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-page"><div class="mock-nav"><span>Cleaning Hub</span><span>Services</span></div><div class="mock-title">Cleaning you can rely on.</div><span class="mock-btn">Get in touch</span></div>
               </div>
             </div>
             <div class="project-body">
-              <div class="tag-row"><span class="tag">Fitness website</span><span class="tag tag--concept">Concept
-                  project</span></div>
-              <h3>FitForge</h3>
-              <p>A high-energy website concept designed around services, calls to action and mobile browsing.</p>
-              <ul class="feature-list">
-                <li>Services presented clearly</li>
-                <li>Strong calls to action</li>
-                <li>Designed for mobile browsing</li>
-              </ul>
-              <div class="project-actions">
-                <a class="text-link" href="https://hakimwebsites.github.io/fit-forge" target="_blank"
-                  rel="noopener">View concept demo<span class="sr-only"> of FitForge (opens in a new tab)</span>
-                  &rarr;</a>
-                <a class="btn btn-outline" href="https://wa.me/" data-wa
-                  data-wa-message="Hello Hakim Digital Studio, I saw the FitForge concept project and would like a similar website for my business."
-                  target="_blank" rel="noopener">Request a similar website</a>
-              </div>
+              <div class="project-meta"><span class="tag">Demo project</span><span>Cleaning services website</span></div>
+              <h3>Hakim Cleaning Hub</h3>
+              <p>A cleaning services website demo presenting cleaning services, business information and contact and enquiry options.</p>
+              <a class="text-link" href="https://hakimwebsites.github.io/hakim-cleaning-demo/" target="_blank" rel="noopener">View live demo<span class="sr-only"> of Hakim Cleaning Hub (opens in a new tab)</span></a>
             </div>
           </article>
-          <article class="project reveal">
-            <div class="project-preview project-preview--sage" role="img"
-              aria-label="Illustrative preview of the Nexora business concept website">
-              <div class="pv-frame">
-                <div class="pv-bar"><i></i><i></i><i></i></div>
-                <div class="pv-site pv-nexora">
-                  <div class="pv-nav"><strong>NEXORA</strong><span>CONTACT</span></div>
-                  <small>BUSINESS SOLUTIONS</small>
-                  <h3>Move your business forward.</h3>
-                  <span class="pv-btn">Learn More</span>
-                </div>
+
+          <article class="project">
+            <div class="mock mock--nx" role="img" aria-label="Illustrative preview of the Nexora business demo website">
+              <div class="mock-frame">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-page"><div class="mock-nav"><span>Nexora</span><span>Contact</span></div><div class="mock-title">Move your business forward.</div><span class="mock-btn">Learn more</span></div>
               </div>
             </div>
             <div class="project-body">
-              <div class="tag-row"><span class="tag">Business website</span><span class="tag tag--concept">Concept
-                  project</span></div>
+              <div class="project-meta"><span class="tag">Demo project</span><span>Business website</span></div>
               <h3>Nexora</h3>
               <p>A clean business website concept focused on professional presentation and clear information.</p>
-              <ul class="feature-list">
-                <li>Professional presentation</li>
-                <li>Clear, well-organised information</li>
-                <li>Contact call to action</li>
-              </ul>
-              <div class="project-actions">
-                <a class="text-link" href="https://hakimwebsites.github.io/nexora" target="_blank" rel="noopener">View
-                  concept demo<span class="sr-only"> of Nexora (opens in a new tab)</span> &rarr;</a>
-                <a class="btn btn-outline" href="https://wa.me/" data-wa
-                  data-wa-message="Hello Hakim Digital Studio, I saw the Nexora concept project and would like a similar website for my business."
-                  target="_blank" rel="noopener">Request a similar website</a>
-              </div>
+              <a class="text-link" href="https://hakimwebsites.github.io/nexora/" target="_blank" rel="noopener">View live demo<span class="sr-only"> of Nexora (opens in a new tab)</span></a>
             </div>
           </article>
         </div>
-        <p class="note-box"><strong>A note on this work:</strong> every project above is a demonstration. When I
-          complete real client projects, they will be shown here and labelled as client work.</p>
+
+        <p style="margin-top:48px"><a class="text-link" href="portfolio.html">See the full portfolio</a></p>
       </div>
     </section>
 
-    <!-- ============ HOW IT WORKS ============ -->
-    <section class="section section--forest" id="process" aria-labelledby="process-title">
+    <!-- ============ HOW WE WORK ============ -->
+    <section class="section section--dark" id="process" aria-labelledby="process-title">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">How it works</span>
-          <h2 id="process-title">Four simple steps from first message to launch.</h2>
+          <hr class="rule" />
+          <h2 id="process-title">How a website project works</h2>
         </div>
         <ol class="steps">
-          <li class="step"><span class="step-num" aria-hidden="true">1</span>
-            <h3>Tell me about your business</h3>
-            <p>Share what you do, who your customers are, and what you want the website to achieve.</p>
+          <li class="step">
+            <h3>Tell us about your business</h3>
+            <p>Share what you do, who your customers are and what the website should achieve.</p>
           </li>
-          <li class="step"><span class="step-num" aria-hidden="true">2</span>
+          <li class="step">
             <h3>Receive a scope and quotation</h3>
-            <p>I send a clear written scope and price, so you know what is included before work begins.</p>
+            <p>A written scope and price, so you know what is included before work begins.</p>
           </li>
-          <li class="step"><span class="step-num" aria-hidden="true">3</span>
+          <li class="step">
             <h3>Review and request revisions</h3>
-            <p>You review the website and request the agreed revisions for your package.</p>
+            <p>You review the website and request the revisions agreed in your quotation.</p>
           </li>
-          <li class="step"><span class="step-num" aria-hidden="true">4</span>
-            <h3>Approve and receive delivery</h3>
-            <p>Once you approve the final website, I deliver it and help you publish it.</p>
+          <li class="step">
+            <h3>Approve and launch</h3>
+            <p>Once you approve the final website, it is delivered and published.</p>
           </li>
         </ol>
-        <p class="process-note">Timelines and prices depend on the agreed scope and on how quickly content and feedback
-          arrive. I confirm both in your quotation.</p>
+        <p style="margin-top:36px">Timelines and prices depend on the agreed scope and on how quickly content and feedback arrive. Both are confirmed in your quotation.</p>
       </div>
     </section>
 
-    <!-- ============ PRICING ============ -->
-    <section class="section" id="pricing" aria-labelledby="pricing-title">
+    <!-- ============ WHY CHOOSE ============ -->
+    <section class="section" aria-labelledby="why-title">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Pricing</span>
-          <h2 id="pricing-title">Straightforward packages, priced in AED.</h2>
-          <p>These are starting points. Your final quotation depends on the agreed scope.</p>
+          <hr class="rule" />
+          <h2 id="why-title">Why choose Hakim Creative Studio</h2>
         </div>
-
-        <!-- Prices are set in js/config.js. The numbers below are the fallback if JavaScript is off. -->
-        <div class="plans">
-          <article class="plan reveal">
-            <div class="plan-flag">For simple needs</div>
-            <h3>Starter Website</h3>
-            <div class="plan-price"><span class="cur">AED</span><span class="amt" data-price="starter">399</span></div>
-            <p class="plan-for">A single, professional page for a new or small business.</p>
-            <h4>Included</h4>
-            <ul>
-              <li>One-page responsive website</li>
-              <li>Business introduction and services</li>
-              <li>Contact or WhatsApp enquiry button</li>
-              <li>Basic search-engine-friendly structure</li>
-              <li>One agreed revision round</li>
-            </ul>
-            <h4>Not included</h4>
-            <ul class="excl">
-              <li>Domain registration</li>
-              <li>Paid hosting or third-party services</li>
-              <li>Premium assets or licences</li>
-              <li>Additional pages</li>
-            </ul>
-            <a class="btn btn-outline" href="https://wa.me/" data-wa
-              data-wa-message="Hello Hakim Digital Studio, I am interested in the Starter Website package. Could you send me a quotation?"
-              target="_blank" rel="noopener">Choose Starter</a>
-          </article>
-
-          <article class="plan plan--featured reveal">
-            <div class="plan-flag">For multi-page sites</div>
-            <h3>Business Website</h3>
-            <div class="plan-price"><span class="cur">AED</span><span class="amt" data-price="business">799</span></div>
-            <p class="plan-for">A fuller website for a business with several services to explain.</p>
-            <h4>Included</h4>
-            <ul>
-              <li>Up to five agreed pages</li>
-              <li>Responsive layout</li>
-              <li>Services and portfolio sections as appropriate</li>
-              <li>Contact form or WhatsApp integration</li>
-              <li>Basic on-page SEO setup</li>
-              <li>Two agreed revision rounds</li>
-            </ul>
-            <h4>Not included</h4>
-            <ul class="excl">
-              <li>Domain registration and paid hosting</li>
-              <li>E-commerce and payment processing</li>
-              <li>Complex backend functionality</li>
-              <li>Pages or work beyond the agreed scope</li>
-            </ul>
-            <a class="btn btn-primary" href="https://wa.me/" data-wa
-              data-wa-message="Hello Hakim Digital Studio, I am interested in the Business Website package. Could you send me a quotation?"
-              target="_blank" rel="noopener">Choose Business</a>
-          </article>
-
-          <article class="plan reveal">
-            <div class="plan-flag">Ongoing support</div>
-            <h3>Website Care</h3>
-            <div class="plan-price"><span class="from">from</span><span class="cur">AED</span><span class="amt"
-                data-price="careFrom">149</span><span class="per">/ month</span></div>
-            <p class="plan-for">Light, regular upkeep for a website I have built.</p>
-            <h4>Included</h4>
-            <ul>
-              <li>Scope-defined minor content updates</li>
-              <li>Basic website checks</li>
-              <li>Maintenance support within agreed limits</li>
-            </ul>
-            <h4>Not included</h4>
-            <ul class="excl">
-              <li>Redesigns, new pages or new features (quoted separately)</li>
-              <li>Domain and hosting renewals or other third-party fees</li>
-              <li>Unlimited changes or on-demand support</li>
-            </ul>
-            <a class="btn btn-outline" href="https://wa.me/" data-wa
-              data-wa-message="Hello Hakim Digital Studio, I am interested in the Website Care plan. Could you tell me more?"
-              target="_blank" rel="noopener">Ask about Website Care</a>
-          </article>
-        </div>
-
-        <div class="pricing-notes">
-          <div>
-            <h3>Not included in any package</h3>
-            <ul>
-              <li>Domain registration</li>
-              <li>Paid hosting or other third-party services</li>
-              <li>Premium fonts, images or licences</li>
-              <li>E-commerce and payment processing</li>
-              <li>Complex backend functionality</li>
-              <li>Additional pages or work outside the agreed scope</li>
-            </ul>
+        <div class="reasons">
+          <div class="reason">
+            <h3>Clear scope before work starts</h3>
+            <p>Every project has a written scope, so extra work is never a surprise.</p>
           </div>
-          <div>
-            <h3>How pricing works</h3>
-            <p>Prices are in UAE dirhams (AED) and are starting points. Revision rounds and maintenance are limited to
-              what each package states &mdash; nothing is unlimited. Third-party fees, such as a domain name, are paid
-              by you directly to the provider and are never assumed to be included.</p>
+          <div class="reason">
+            <h3>Built for every screen</h3>
+            <p>Websites are responsive, so they read well on phones, tablets and desktops.</p>
+          </div>
+          <div class="reason">
+            <h3>Plain, fast technology</h3>
+            <p>Sites use HTML, CSS and JavaScript, which keeps them quick and simple to host and maintain.</p>
+          </div>
+          <div class="reason">
+            <h3>Honest about what is a demo</h3>
+            <p>Concept projects are labelled as concepts. No invented clients, testimonials or results.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section class="section section--white" id="about" aria-labelledby="about-title">
-      <div class="container about-grid">
-        <div class="about-photo reveal">
-          <picture>
-            <source srcset="images/hakim.webp" type="image/webp" />
-            <img src="images/hakim.jpg" width="800" height="960" loading="lazy"
-              alt="Hakim, founder of Hakim Digital Studio, at his desk" />
-          </picture>
-        </div>
-        <div class="about-text">
-          <span class="eyebrow">About</span>
-          <h2 id="about-title">An independent studio for small businesses.</h2>
-          <p>Hakim Digital Studio is an independent web design and development studio based in Dubai. I'm Hakim, and I
-            build clean, responsive websites for small businesses and entrepreneurs who want to look professional online
-            and make it easy for customers to get in touch.</p>
-          <p>The projects on this site are concept projects, and I label them that way. What I offer is careful work,
-            clear communication and straightforward terms.</p>
-          <div class="principles">
-            <div>
-              <h3>Clean and functional</h3>
-              <p>Simple layouts that put the important information first.</p>
-            </div>
-            <div>
-              <h3>Mobile-friendly</h3>
-              <p>Every site is built to work well on a phone.</p>
-            </div>
-            <div>
-              <h3>Clear communication</h3>
-              <p>You know the scope, the steps and the next action.</p>
-            </div>
-            <div>
-              <h3>Fair, transparent terms</h3>
-              <p>A written quotation and no hidden extras.</p>
-            </div>
-          </div>
-          <a class="btn btn-primary" href="#contact">Talk to me about your website</a>
-          <ul class="skills" aria-label="Skills and tools">
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Responsive design</li>
-            <li>GitHub Pages</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SHOP TEASER ============ -->
-    <section class="section section--sage" id="shop-teaser" aria-labelledby="shop-title">
-      <div class="container teaser-grid teaser">
+    <!-- ============ CONTACT CTA ============ -->
+    <section class="section section--grey" aria-labelledby="cta-title">
+      <div class="container cta-band">
         <div>
-          <span class="eyebrow">Shop</span>
-          <h2 id="shop-title">Digital products, added gradually.</h2>
-          <p>Alongside client work, I'm preparing original digital products: website templates, business social media
-            templates and printable planners. The shop currently shows sample listings &mdash; checkout is not live yet.
-          </p>
-          <a class="btn btn-primary" href="shop.html">Browse the sample shop</a>
+          <h2 id="cta-title">Have a project in mind?</h2>
+          <p>Tell us what you need and we will reply with questions or a proposed scope.</p>
         </div>
-        <ul class="teaser-list">
-          <li>Original website templates</li>
-          <li>Business social media templates</li>
-          <li>Printable planners and trackers</li>
-          <li>Family and productivity printables</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ FAQ ============ -->
-    <section class="section" id="faq" aria-labelledby="faq-title">
-      <div class="container faq-grid">
-        <div class="faq-intro">
-          <span class="eyebrow">FAQ</span>
-          <h2 id="faq-title">Questions you might have.</h2>
-          <p>If your question isn't here, send me a message and I'll answer it.</p>
-          <a class="text-link" href="#contact">Ask me directly &rarr;</a>
-        </div>
-        <div class="faq-list">
-          <details>
-            <summary>How does the website process work?</summary>
-            <div class="answer">
-              <p>You tell me about your business, I send a project scope and quotation, I build the website for your
-                review, and you can request the revisions included in your package. Once you approve the final version,
-                I deliver it. The steps are set out in the <a class="text-link" href="#process">How it works</a>
-                section.</p>
-            </div>
-          </details>
-          <details>
-            <summary>How long will my project take?</summary>
-            <div class="answer">
-              <p>It depends on the scope and on how quickly I receive your content and feedback. A one-page website is
-                usually quicker than a multi-page one. I confirm a timeline in your quotation rather than promising one
-                in advance.</p>
-            </div>
-          </details>
-          <details>
-            <summary>What do I need to provide?</summary>
-            <div class="answer">
-              <p>Your business details, the services you offer, your contact information and any logo, photos or
-                examples you like. I can help structure the wording, but accurate information and images you have the
-                right to use need to come from you.</p>
-            </div>
-          </details>
-          <details>
-            <summary>What do the revision rounds include?</summary>
-            <div class="answer">
-              <p>A revision round is one consolidated set of change requests to the agreed design and content. The
-                Starter Website includes one round and the Business Website includes two. Changes beyond that, or work
-                outside the agreed scope, are quoted separately. Revisions are not unlimited.</p>
-            </div>
-          </details>
-          <details>
-            <summary>Are the domain name and hosting included?</summary>
-            <div class="answer">
-              <p>No. Domain registration and any paid hosting or third-party services are separate costs that you pay
-                directly to the provider. Many simple websites can be hosted on free or low-cost static hosting, and I
-                can help publish your finished website to the host you choose.</p>
-            </div>
-          </details>
-          <details>
-            <summary>How do payments work?</summary>
-            <div class="answer">
-              <p>Payment terms are written into your quotation before work begins, typically a deposit to start and the
-                balance before final delivery. I will confirm the amounts and accepted payment methods in the quotation.
-              </p>
-            </div>
-          </details>
-          <details>
-            <summary>Do you offer ongoing maintenance?</summary>
-            <div class="answer">
-              <p>Yes, through the Website Care plan, which covers minor content updates, basic website checks and
-                support within agreed limits. It is not unlimited: larger changes, new pages or new features are quoted
-                separately.</p>
-            </div>
-          </details>
-          <details>
-            <summary>Can you redesign my existing website?</summary>
-            <div class="answer">
-              <p>Yes. Send me the link and I will tell you what I think could be improved. I rebuild the front end as a
-                clean, responsive static website. I don't migrate large platforms, databases or online stores.</p>
-            </div>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section class="section section--forest" id="contact" aria-labelledby="contact-title">
-      <div class="container contact-grid">
-        <div class="contact-copy">
-          <span class="eyebrow">Contact</span>
-          <h2 id="contact-title">Request a quotation.</h2>
-          <p>Tell me about your business and what you need. I'll reply with questions or a proposed scope. The quickest
-            way to reach me is WhatsApp.</p>
-          <div class="btn-row">
-            <a class="btn btn-light" href="https://wa.me/" data-wa
-              data-wa-message="Hello Hakim Digital Studio, I am interested in getting a website for my business. Could you tell me about your packages?"
-              target="_blank" rel="noopener">Message on WhatsApp</a>
-            <a class="btn btn-outline-light" href="mailto:" data-email-link data-email-subject="Website enquiry">Send an
-              email</a>
-          </div>
-          <dl class="contact-facts">
-            <div>
-              <dt>Based in</dt>
-              <dd>Dubai, UAE</dd>
-            </div>
-            <div>
-              <dt>Availability</dt>
-              <dd>Open for freelance projects</dd>
-            </div>
-            <div>
-              <dt>Reply time</dt>
-              <dd>Usually within 24 hours</dd>
-            </div>
-            <div>
-              <dt>Email</dt>
-              <dd data-email-text>hakimwebsites.ug@gmail.com</dd>
-            </div>
-          </dl>
-        </div>
-
-        <div class="form-card">
-          <h3>Quotation request</h3>
-          <p>Fields marked * are required.</p>
-          <form id="enquiryForm" novalidate>
-            <div class="field">
-              <label for="f-name">Your name *</label>
-              <input id="f-name" name="name" type="text" autocomplete="name" required />
-            </div>
-            <div class="field-row">
-              <div class="field">
-                <label for="f-business">Business type <span class="opt">(optional)</span></label>
-                <input id="f-business" name="business" type="text" placeholder="e.g. caf&eacute;, salon, consultant" />
-              </div>
-              <div class="field">
-                <label for="f-service">Service needed *</label>
-                <select id="f-service" name="service" required>
-                  <option value="">Choose a service</option>
-                  <option>One-page landing website</option>
-                  <option>Small-business website</option>
-                  <option>Portfolio website</option>
-                  <option>Restaurant or caf&eacute; website</option>
-                  <option>Website redesign</option>
-                  <option>WhatsApp enquiry integration</option>
-                  <option>Website Care (maintenance)</option>
-                  <option>Digital products</option>
-                  <option>Not sure yet</option>
-                </select>
-              </div>
-            </div>
-            <div class="field">
-              <label for="f-budget">Budget range <span class="opt">(optional)</span></label>
-              <select id="f-budget" name="budget">
-                <option value="">Prefer to discuss</option>
-                <option>Under AED 400</option>
-                <option>AED 400 &ndash; 800</option>
-                <option>AED 800 &ndash; 1,500</option>
-                <option>Above AED 1,500</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="f-email">Email <span class="opt">(optional &mdash; only if you'd like a reply by
-                  email)</span></label>
-              <input id="f-email" name="email" type="email" autocomplete="email" />
-            </div>
-            <div class="field">
-              <label for="f-message">About your project *</label>
-              <textarea id="f-message" name="message" required
-                placeholder="What does your business do, and what would you like the website to help with?"></textarea>
-            </div>
-            <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1"
-                  autocomplete="off" /></label></div>
-
-            <div class="form-actions">
-              <button class="btn btn-primary" type="submit">Send enquiry</button>
-              <button class="btn btn-outline" type="button" id="emailEnquiry">Send by email instead</button>
-            </div>
-            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-            <p class="form-note" id="formNote">Sending opens WhatsApp with your details filled in &mdash; nothing is
-              sent until you press send there. I use your details only to reply to your enquiry. See the <a
-                class="text-link" href="privacy.html">Privacy Policy</a>.</p>
-          </form>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="contact.html">Request a Quote</a>
+          <a class="btn btn-outline" href="https://wa.me/" data-wa target="_blank" rel="noopener">Message on WhatsApp</a>
         </div>
       </div>
     </section>
 
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a class="brand" href="index.html" aria-label="Hakim Digital Studio — home">
-            <span class="brand-mark" aria-hidden="true">H</span>
-            <span class="brand-name">Hakim Digital Studio</span>
-          </a>
-          <p>Clean, responsive websites for small businesses, and original digital products.</p>
-        </div>
-
-        <nav aria-label="Footer navigation">
-          <h3>Explore</h3>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="index.html#services">Services</a></li>
-            <li><a href="index.html#portfolio">Portfolio</a></li>
-            <li><a href="index.html#pricing">Pricing</a></li>
-            <li><a href="index.html#about">About</a></li>
-            <li><a href="shop.html">Shop</a></li>
-          </ul>
-        </nav>
-
-        <nav aria-label="Footer services">
-          <h3>Services</h3>
-          <ul>
-            <li><a href="index.html#svc-landing">One-page landing websites</a></li>
-            <li><a href="index.html#svc-business">Small-business websites</a></li>
-            <li><a href="index.html#svc-portfolio">Portfolio websites</a></li>
-            <li><a href="index.html#svc-restaurant">Restaurant &amp; café websites</a></li>
-            <li><a href="index.html#svc-redesign">Website redesigns</a></li>
-            <li><a href="index.html#svc-whatsapp">WhatsApp enquiry integration</a></li>
-            <li><a href="index.html#svc-care">Basic website maintenance</a></li>
-          </ul>
-        </nav>
-
-        <div>
-          <h3>Contact</h3>
-          <ul>
-            <li><a href="https://wa.me/" data-wa target="_blank" rel="noopener">WhatsApp</a></li>
-            <li><a href="mailto:" data-email-link data-email-subject="Website enquiry"><span
-                  data-email-text>Email</span></a></li>
-            <li><a href="index.html#contact">Request a quotation</a></li>
-          </ul>
-          <h3 style="margin-top:26px">Legal</h3>
-          <ul>
-            <li><a href="privacy.html">Privacy Policy</a></li>
-            <li><a href="terms.html">Terms and Conditions</a></li>
-            <li><a href="refund-policy.html">Refund Policy</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; <span data-year>2026</span> Hakim Digital Studio. All rights reserved.</span>
-        <span>Dubai, UAE</span>
-      </div>
-    </div>
-  </footer>
-
-  <a class="floating-wa" href="index.html#contact" data-wa target="_blank" rel="noopener"
-    aria-label="Chat on WhatsApp">WhatsApp</a>
+  <div id="site-footer"></div>
 
   <script src="js/config.js"></script>
+  <script src="js/layout.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/catalogue.js"></script>
 </body>
-
 </html>
