@@ -1,4 +1,4 @@
-# robots.txt — allows search engines to crawl the whole site.
+# robots.txt: allows search engines to crawl the whole site.
 User-agent: *
 Allow: /
 
