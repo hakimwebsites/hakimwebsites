@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Replace every YOUR-SITE-URL with your real published address, e.g.
-     https://yourname.github.io/your-repo   (no trailing slash needed in the pattern below).
-     Then you can submit this sitemap in Google Search Console. -->
+     https://hakimwebsites.github.io/hakimwebsites   (no trailing slash).
+     Then submit this sitemap in Google Search Console.
+     Product pages (product.html?id=...) are not listed: add them here once products are on sale. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://YOUR-SITE-URL/index.html</loc></url>
-  <url><loc>https://YOUR-SITE-URL/shop.html</loc></url>
+  <url><loc>https://YOUR-SITE-URL/services.html</loc></url>
+  <url><loc>https://YOUR-SITE-URL/templates.html</loc></url>
+  <url><loc>https://YOUR-SITE-URL/digital-products.html</loc></url>
+  <url><loc>https://YOUR-SITE-URL/portfolio.html</loc></url>
+  <url><loc>https://YOUR-SITE-URL/about.html</loc></url>
+  <url><loc>https://YOUR-SITE-URL/contact.html</loc></url>
+  <url><loc>https://YOUR-SITE-URL/licence.html</loc></url>
   <url><loc>https://YOUR-SITE-URL/privacy.html</loc></url>
   <url><loc>https://YOUR-SITE-URL/terms.html</loc></url>
   <url><loc>https://YOUR-SITE-URL/refund-policy.html</loc></url>
