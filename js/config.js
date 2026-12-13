@@ -23,5 +23,17 @@ window.SITE_CONFIG = {
 
   // OPTIONAL: form service URL (Formspree or Web3Forms). Leave "" for now:
   // the form then hands the enquiry to WhatsApp or email, so nothing is lost.
-  formEndpoint: ""
+  formEndpoint: "",
+
+  // Currency shown before package prices.
+  currency: "AED",
+
+  // Package STARTING prices on the home page. Leave null to show "Price on request".
+  // To show a price, type a number, e.g.  landing: 399   ->  shows "From AED 399".
+  // Only enter prices you have decided on: customers will see them.
+  packages: {
+    landing: null,
+    business: null,
+    multipage: null
+  }
 };
