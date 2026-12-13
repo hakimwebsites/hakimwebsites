@@ -6,7 +6,7 @@
     "A product only gets a Buy button when status is 'available' AND price is a number AND payhipUrl is a real https://payhip.com/... link.",
     "While payhipUrl is PAYHIP_URL_GOES_HERE the product can never be bought, even if you set 'available' by mistake.",
     "price: a number (e.g. 149) or null while the price is not decided. currency is shown before the price.",
-    "cover: leave null for an automatic designed cover, or give an image path that EXISTS in the repository, e.g. images/products/my-cover.jpg.",
+    "cover: leave null for an automatic designed cover, or give an image path that EXISTS in the repository, e.g. assets/images/products/my-cover.jpg.",
     "previews: a list of {src, alt, label}. Only use image paths that exist. Leave [] until you have real screenshots.",
     "sample: true shows a 'Sample listing' label. Remove the line (or set false) for real products.",
     "featured: true lets an AVAILABLE product appear in the home page 'featured' section.",
