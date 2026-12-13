@@ -1,6 +1,9 @@
-# robots.txt: allows search engines to crawl the whole site.
+# robots.txt
+# NOTE: search engines only read robots.txt from the very top of a domain
+# (https://hakimwebsites.github.io/robots.txt). On a GitHub Pages PROJECT site such as
+# /hakimwebsites/ this file is not read, so it is harmless but not relied on.
+# It will work properly once you use a custom domain.
 User-agent: *
 Allow: /
 
-# After you publish, replace YOUR-SITE-URL with your real address (and remove the leading "# ")
-# Sitemap: https://YOUR-SITE-URL/sitemap.xml
+Sitemap: https://hakimwebsites.github.io/hakimwebsites/sitemap.xml
