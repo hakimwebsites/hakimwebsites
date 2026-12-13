@@ -53,6 +53,15 @@
     });
   }
 
+  /* ---------- Package prices (from config.js) ---------- */
+  function initPackages() {
+    var pk = CFG.packages || {};
+    document.querySelectorAll("[data-pkg-price]").forEach(function (el) {
+      var v = pk[el.getAttribute("data-pkg-price")];
+      el.textContent = (typeof v === "number") ? "From " + (CFG.currency || "AED") + " " + v.toLocaleString("en-US") : "Price on request";
+    });
+  }
+
   /* ---------- Mobile navigation ---------- */
   function initNav() {
     var toggle = document.getElementById("menuToggle");
@@ -168,6 +177,6 @@
 
   window.HCS = { waLink: waLink, refresh: function () { initWhatsApp(); initEmail(); } };
 
-  function start() { initWhatsApp(); initEmail(); initNav(); initYear(); initContactForm(); }
+  function start() { initWhatsApp(); initEmail(); initPackages(); initNav(); initYear(); initContactForm(); }
   if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", start); } else { start(); }
 })();
